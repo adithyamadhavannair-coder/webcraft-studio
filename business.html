@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WebCraft Studio - Interactive Agency</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        *{margin:0;padding:0;box-sizing:border-box}body{font-family:'Inter',sans-serif;line-height:1.6;color:#fff;background:#0a0a0a;overflow-x:hidden}.container{max-width:1400px;margin:0 auto;padding:0 20px}.header{background:rgba(10,10,10,0.98);color:#fff;padding:1rem 0;position:fixed;width:100%;top:0;z-index:1000;box-shadow:0 4px 40px rgba(255,255,255,0.1);backdrop-filter:blur(20px);transition:all .3s}.header.scrolled{background:rgba(10,10,10,0.99)}.header .container{display:flex;justify-content:space-between;align-items:center}.logo{font-size:28px;font-weight:900;letter-spacing:-1px;background:linear-gradient(45deg,#667eea,#ff6b6b);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}.nav ul{display:flex;gap:2.5rem;list-style:none}.nav a{color:#fff;text-decoration:none;font-weight:500;position:relative;transition:all .3s;font-size:16px}.nav a::after{content:'';position:absolute;bottom:-5px;left:0;width:0;height:2px;background:linear-gradient(90deg,#667eea,#ff6b6b);transition:all .3s}.nav a:hover::after{width:100%}.nav a:hover{color:#ffd700}.mobile-menu{display:none}@media (max-width:768px){.mobile-menu{display:block;cursor:pointer;font-size:24px}}.hero{padding:140px 0 100px;background:linear-gradient(135deg,#1a1a2e 0%,#16213e 40%,#0f0f23 100%);color:#fff;text-align:center;position:relative;overflow:hidden}.hero::before{content:'';position:absolute;top:0;left:0;right:0;bottom:0;background:radial-gradient(circle at 20% 20%,rgba(102,126,234,0.4) 0%,transparent 50%),radial-gradient(circle at 80% 80%,rgba(255,107,107,0.4) 0%,transparent 50%),radial-gradient(circle at 40% 60%,rgba(78,205,196,0.3) 0%,transparent 50%);animation:heroPulse 8s ease-in-out infinite}.hero-content{position:relative;z-index:2;max-width:900px;margin:0 auto}.hero h1{font-size:clamp(3rem,6vw,5rem);font-weight:900;margin-bottom:1.5rem;text-shadow:0 8px 30px rgba(0,0,0,0.8);animation:floatIn 1s ease-out}.hero-subtitle{font-size:1.4rem;margin-bottom:2.5rem;opacity:0.95;text-shadow:0 4px 20px rgba(0,0,0,0.8);animation:floatIn 1.2s ease-out 0.2s both}.cta-primary,.cta-secondary{background:linear-gradient(45deg,#ff6b6b,#ff8e8e);color:#fff;padding:1.2rem 3rem;font-size:1.3rem;font-weight:700;border-radius:50px;border:none;cursor:pointer;transition:all .4s cubic-bezier(0.68,-0.55,0.265,1.55);box-shadow:0 15px 40px rgba(255,107,107,0.6);text-decoration:none;display:inline-block;position:relative;overflow:hidden;text-transform:uppercase;letter-spacing:1px}.cta-primary:hover{transform:translateY(-5px) scale(1.05);box-shadow:0 25px 60px rgba(255,107,107,0.8)}.cta-secondary{background:linear-gradient(45deg,#667eea,#764ba2);margin-left:1.5rem}.cta-secondary:hover{transform:translateY(-5px) scale(1.05);box-shadow:0 25px 60px rgba(102,126,234,0.8)}@keyframes heroPulse{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(1.05);opacity:0.8}}@keyframes floatIn{from{opacity:0;transform:translateY(50px)}to{opacity:1;transform:translateY(0)}}.features{padding:100px 0;background:#111;position:relative}.features::before{content:'';position:absolute;top:0;left:0;right:0;height:1px;background:linear-gradient(90deg,transparent,#667eea,#ff6b6b,transparent)}.features h2{text-align:center;font-size:3rem;margin-bottom:5rem;color:#fff;font-weight:900;text-shadow:0 4px 20px rgba(0,0,0,0.8);position:relative}.features-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:3rem}.feature-card{background:rgba(255,255,255,0.03);border-radius:25px;padding:3rem 2rem;text-align:center;box-shadow:0 25px 60px rgba(0,0,0,0.6);transition:all .4s cubic-bezier(0.68,-0.55,0.265,1.55);border:1px solid rgba(255,255,255,0.08);backdrop-filter:blur(15px);position:relative;overflow:hidden}.feature-card::before{content:'';position:absolute;top:0;left:0;right:0;height:4px;background:linear-gradient(90deg,#667eea,#ff6b6b,#4ecdc4)}.feature-card:hover{transform:translateY(-15px) rotateX(5deg);box-shadow:0 40px 80px rgba(0,0,0,0.8);border-color:rgba(255,255,255,0.2)}.feature-icon{font-size:4rem;background:linear-gradient(45deg,#667eea,#ff6b6b);width:100px;height:100px;border-radius:50%;display:flex;align-items:center;justify-content:center;margin:0 auto 1.5rem;box-shadow:0 10px 30px rgba(102,126,234,0.4);animation:spin 20s linear infinite}.feature-card h3{font-size:1.8rem;margin-bottom:1rem;color:#fff;font-weight:700}.feature-card p{color:#ccc;font-size:1.1rem}.stats{display:flex;justify-content:center;gap:4rem;margin-top:4rem;flex-wrap:wrap}@media (max-width:768px){.stats{gap:2rem}}.stat{font-size:3rem;font-weight:900;color:#667eea;text-shadow:0 4px 15px rgba(102,126,234,0.5)}@keyframes spin{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}.portfolio{padding:100px 0;background:#0a0a0a}.portfolio h2{text-align:center;font-size:3rem;margin-bottom:5rem;color:#fff;font-weight:900}.portfolio-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(350px,1fr));gap:2rem}.portfolio-item{background:rgba(255,255,255,0.02);border-radius:20px;overflow:hidden;box-shadow:0 20px 60px rgba(0,0,0,0.7);transition:all .4s ease;border:1px solid rgba(255,255,255,0.05);backdrop-filter:blur(10px);cursor:pointer;position:relative}.portfolio-item::before{content:'';position:absolute;top:0;left:0;right:0;height:0;background:linear-gradient(45deg,#667eea,#ff6b6b);transition:all .4s ease;z-index:1}.portfolio-item:hover::before{height:100%}.portfolio-item:hover{transform:translateY(-10px) scale(1.02);box-shadow:0 40px 100px rgba(0,0,0,0.9)}.portfolio-img{height:220px;background:linear-gradient(45deg,#1a1a2e,#16213e);display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff;font-size:1.3rem;font-weight:600;position:relative;overflow:hidden}.portfolio-img i{font-size:4rem;margin-bottom:0.5rem;animation:pulse 2s infinite}.portfolio-info{padding:2rem;position:relative;z-index:2}.portfolio-info h4{font-size:1.6rem;margin-bottom:0.5rem;color:#fff;font-weight:700}.portfolio-info p{color:#ccc}@keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.1)}}.pricing{padding:100px 0;background:#111}.pricing h2{text-align:center;font-size:3rem;margin-bottom:5rem;color:#fff;font-weight:900}.pricing-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:2.5rem}.price-card{background:rgba(255,255,255,0.02);border-radius:25px;padding:3rem;text-align:center;box-shadow:0 30px 80px rgba(0,0,0,0.7);position:relative;overflow:hidden;border:1px solid rgba(255,255,255,0.08);backdrop-filter:blur(20px);transition:all .5s cubic-bezier(0.68,-0.55,0.265,1.55)}.price-card.featured{transform:scale(1.08);border:2px solid #ff6b6b;box-shadow:0 40px 100px rgba(255,107,107,0.3)}.price-card::before{content:'';position:absolute;top:-50%;left:-50%;width:200%;height:200%;background:radial-gradient(circle,rgba(102,126,234,0.1) 0%,transparent 70%);animation:priceGlow 6s ease-in-out infinite;pointer-events:none}.price-badge{position:absolute;top:20px;right:-35px;background:linear-gradient(45deg,#ff6b6b,#ff8e8e);color:#fff;padding:8px 50px;font-size:0.9rem;font-weight:700;transform:rotate(45deg);box-shadow:0 8px 25px rgba(255,107,107,0.6);animation:badgeFloat 3s ease-in-out infinite}.price-header h3{font-size:1.8rem;color:#fff;margin-bottom:0.5rem;font-weight:700}.price-header .price{font-size:4rem;font-weight:900;color:#667eea;margin-bottom:1rem;text-shadow:0 8px 30px rgba(102,126,234,0.6);animation:pricePulse 2s infinite}.price-features{list-style:none;margin-bottom:2.5rem;padding:0}.price-features li{padding:1rem 0;color:#ccc;border-bottom:1px solid rgba(255,255,255,0.05);display:flex;align-items:center;justify-content:center;gap:1rem;font-size:1.1rem;transition:all .3s}.price-features li:hover{color:#fff;transform:translateX(10px)}.price-features li i{color:#4caf50;font-size:1.2rem}.price-cta{width:100%;padding:1.2rem 3rem;font-size:1.2rem;background:linear-gradient(45deg,#667eea,#764ba2);color:#fff;border-radius:15px;text-decoration:none;font-weight:700;transition:all .4s;transform:translateY(0)}.price-cta:hover{transform:translateY(-5px);box-shadow:0 20px 50px rgba(102,126,234,0.6)}@keyframes priceGlow{0%,100%{transform:scale(1) rotate(0deg)}33%{transform:scale(1.1) rotate(120deg)}66%{transform:scale(1.1) rotate(240deg)}}@keyframes badgeFloat{0%,100%{transform:rotate(45deg) translateY(0)}50%{transform:rotate(45deg) translateY(-5px)}}@keyframes pricePulse{0%,100%{text-shadow:0 8px 30px rgba(102,126,234,0.6)}50%{text-shadow:0 8px 40px rgba(102,126,234,1)}}.contact{padding:120px 0;background:linear-gradient(135deg,#1a1a2e 0%,#16213e 50%,#0f0f23 100%);position:relative;overflow:hidden}.contact::before{content:'';position:absolute;top:0;left:0;right:0;bottom:0;background:radial-gradient(circle at 30% 30%,rgba(102,126,234,0.3) 0%,transparent 50%),radial-gradient(circle at 70% 70%,rgba(255,107,107,0.3) 0%,transparent 50%),radial-gradient(circle at 10% 80%,rgba(78,205,196,0.2) 0%,transparent 50%);animation:contactWave 12s ease-in-out infinite}.contact h2{text-align:center;font-size:3.5rem;margin-bottom:6rem;color:#fff;font-weight:900;text-shadow:0 8px 40px rgba(0,0,0,0.9);position:relative;z-index:2}.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:6rem;align-items:center}@media (max-width:768px){.contact-grid{grid-template-columns:1fr;gap:3rem;text-align:center}}.contact-form{max-width:550px;margin:0 auto;position:relative;z-index:2}.form-group{margin-bottom:2rem}.form-group label{display:block;margin-bottom:0.75rem;font-weight:600;color:#ddd;font-size:1rem}.form-group input,.form-group textarea,.form-group select{width:100%;padding:1.2rem 1.5rem;border:2px solid rgba(255,255,255,0.1);border-radius:15px;font-size:1.1rem;background:rgba(255,255,255,0.03);color:#fff;transition:all .4s;backdrop-filter:blur(15px);font-family:'Inter',sans-serif}.form-group input::placeholder,.form-group textarea::placeholder{color:rgba(255,255,255,0.4)}.form-group input:focus,.form-group textarea:focus,.form-group select:focus{outline:none;border-color:#667eea;background:rgba(255,255,255,0.08);box-shadow:0 0 0 4px rgba(102,126,234,0.2);transform:translateY(-2px)}.btn-submit{width:100%;padding:1.5rem 3rem;background:linear-gradient(45deg,#ff6b6b,#ff5252);color:#fff;border:none;border-radius:15px;font-size:1.3rem;font-weight:900;cursor:pointer;transition:all .4s cubic-bezier(0.68,-0.55,0.265,1.55);box-shadow:0 15px 50px rgba(255,107,107,0.6);text-transform:uppercase;letter-spacing:1px;position:relative;z-index:2;overflow:hidden}.btn-submit::before{content:'';position:absolute;top:0;left:-100%;width:100%;height:100%;background:linear-gradient(90deg,transparent,rgba(255,255,255,0.3),transparent);transition:left .5s}.btn-submit:hover::before{left:100%}.btn-submit:hover{transform:translateY(-5px) scale(1.02);box-shadow:0 25px 70px rgba(255,107,107,0.9)}@keyframes contactWave{0%,100%{transform:translateX(0) scale(1)}25%{transform:translateX(-10px) scale(1.02)}75%{transform:translateX(10px) scale(1.02)}}.footer{background:#000;color:#666;padding:3rem 0;text-align:center;border-top:1px solid rgba(255,255,255,0.05)}.social-links{display:flex;justify-content:center;gap:2rem;margin-top:2rem;flex-wrap:wrap}.social-links a{color:#666;font-size:2rem;transition:all .4s;transform:translateY(0)}.social-links a:hover{color:#667eea;transform:translateY(-8px) scale(1.2)}@media (max-width:768px){.header .container{flex-direction:column;gap:1rem;padding:1rem}.nav ul{flex-wrap:wrap;justify-content:center;gap:1.5rem}.hero{padding:100px 0 60px}.services,.pricing,.portfolio{padding:60px 0}.pricing-grid,.services-grid,.portfolio-grid,.features-grid{grid-template-columns:1fr}.contact-grid{grid-template-columns:1fr;gap:3rem}.contact h2{font-size:2.5rem}}
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="container">
+            <div class="logo">WebCraft Studio</div>
+            <nav class="nav">
+                <ul>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#portfolio">Portfolio</a></li>
+                    <li><a href="#pricing">Pricing</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>We Build Useful Websites</h1>
+                <p class="hero-subtitle">Your business deserves a website that converts visitors into customers. We create fast, beautiful, and profitable websites that work 24/7.</p>
+                <div style="display:flex;flex-wrap:wrap;justify-content:center;gap:1.5rem">
+                    <a href="#contact" class="cta-primary">Get Free Quote</a>
+                    <a href="#portfolio" class="cta-secondary">See Portfolio</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features -->
+    <section id="services" class="features">
+        <div class="container">
+            <h2>Interactive Services</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fas fa-rocket"></i></div>
+                    <h3>Business Websites</h3>
+                    <p>Professional sites with parallax scrolling, animations, and lead generation forms that convert 3x better.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fas fa-store"></i></div>
+                    <h3>eCommerce Stores</h3>
+                    <p>Lightning-fast shops with cart animations, one-click checkout, and abandoned cart recovery.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fas fa-mobile-alt"></i></div>
+                    <h3>PWA Apps</h3>
+                    <p>Installable web apps with offline mode, push notifications, and native performance.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fas fa-tools"></i></div>
+                    <h3>Custom Tools</h3>
+                    <p>Interactive calculators, sticker makers, AI chatbots, and booking systems with real-time updates.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fas fa-chart-line"></i></div>
+                    <h3>SEO Mastery</h3>
+                    <p>Google #1 rankings with animated counters, schema markup, and conversion tracking.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fas fa-headset"></i></div>
+                    <h3>Premium Support</h3>
+                    <p>Live chat integration, 24/7 monitoring, auto-updates, and performance optimization.</p>
+                </div>
+            </div>
+            <div class="stats">
+                <div><div class="stat" data-target="150">0</div><div>Projects</div></div>
+                <div><div class="stat" data-target="97">0</div><div>% Satisfaction</div></div>
+                <div><div class="stat" data-target="24">0</div><div>Hour Delivery</div></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio -->
+    <section id="portfolio" class="portfolio">
+        <div class="container">
+            <h2>Interactive Portfolio</h2>
+            <div class="portfolio-grid">
+                <div class="portfolio-item">
+                    <div class="portfolio-img">
+                        <i class="fas fa-camera-retro"></i>
+                        <div>Sticker Maker</div>
+                    </div>
+                    <div class="portfolio-info">
+                        <h4>MAKESSTICKERS PWA</h4>
+                        <p>Live camera stickers with AI magic effects. iOS/Android ready.</p>
+                    </div>
+                </div>
+                <div class="portfolio-item">
+                    <div class="portfolio-img">
+                        <i class="fas fa-robot"></i>
+                        <div>AI Generator</div>
+                    </div>
+                    <div class="portfolio-info">
+                        <h4>ContentBot Pro</h4>
+                        <p>AI content writer with real-time previews and SEO scores.</p>
+                    </div>
+                </div>
+                <div class="portfolio-item">
+                    <div class="portfolio-img">
+                        <i class="fas fa-shopping-cart"></i>
+                        <div>eCommerce</div>
+                    </div>
+                    <div class="portfolio-info">
+                        <h4>FashionHub Store</h4>
+                        <p>Animated cart with 200% conversion boost and live inventory.</p>
+                    </div>
+                </div>
+                <div class="portfolio-item">
+                    <div class="portfolio-img">
+                        <i class="fas fa-calendar-check"></i>
+                        <div>Booking App</div>
+                    </div>
+                    <div class="portfolio-info">
+                        <h4>BookEasy Pro</h4>
+                        <p>Real-time booking with calendar sync and payment integration.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing -->
+    <section id="pricing" class="pricing">
+        <div class="container">
+            <h2>Interactive Pricing</h2>
+            <div class="pricing-grid">
+                <div class="price-card">
+                    <div class="price-header">
+                        <h3>Starter Pack</h3>
+                        <div class="price">$497</div>
+                    </div>
+                    <ul class="price-features">
+                        <li><i class="fas fa-check"></i> 5-Page Website</li>
+                        <li><i class="fas fa-check"></i> Mobile Responsive</li>
+                        <li><i class="fas fa-check"></i> Contact Form</li>
+                        <li><i class="fas fa-check"></i> 1 Month Support</li>
+                    </ul>
+                    <a href="#contact" class="price-cta">Start Project</a>
+                </div>
+                <div class="price-card featured">
+                    <div class="price-badge">BEST VALUE</div>
+                    <div class="price-header">
+                        <h3>Business Pro</h3>
+                        <div class="price">$997</div>
+                    </div>
+                    <ul class="price-features">
+                        <li><i class="fas fa-check"></i> 10+ Pages</li>
+                        <li><i class="fas fa-check"></i> eCommerce Ready</li>
+                        <li><i class="fas fa-check"></i> SEO Optimized</li>
+                        <li><i class="fas fa-check"></i> 6 Months Support</li>
+                        <li><i class="fas fa-check"></i> Analytics Setup</li>
+                    </ul>
+                    <a href="#contact" class="price-cta">Get Pro</a>
+                </div>
+                <div class="price-card">
+                    <div class="price-header">
+                        <h3>Custom Elite</h3>
+                        <div class="price">$2,997+</div>
+                    </div>
+                    <ul class="price-features">
+                        <li><i class="fas fa-check"></i> Unlimited Pages</li>
+                        <li><i class="fas fa-check"></i> Custom Features</li>
+                        <li><i class="fas fa-check"></i> PWA/Mobile App</li>
+                        <li><i class="fas fa-check"></i> 12 Months Support</li>
+                        <li><i class="fas fa-check"></i> Marketing Setup</li>
+                    </ul>
+                    <a href="#contact" class="price-cta">Custom Quote</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2>Start Your Project</h2>
+            <div class="contact-grid">
+                <div>
+                    <h3 style="font-size:2.5rem;margin-bottom:1.5rem;font-weight:900">Free Quote in 24h</h3>
+                    <p style="font-size:1.3rem;opacity:0.95;margin-bottom:2rem">Interactive websites that generate real revenue. Tell us your vision.</p>
+                    <div style="font-size:1.2rem">
+                        <p style="margin-bottom:1rem"><i class="fas fa-envelope" style="color:#667eea;margin-right:1rem"></i> hello@webcraftstudio.com</p>
+                        <p><i class="fas fa-phone" style="color:#ff6b6b;margin-right:1rem"></i> +1 (555) 123-4567</p>
+                    </div>
+                </div>
+                <form class="contact-form">
+                    <div class="form-group">
+                        <label><i class="fas fa-user" style="color:#667eea;margin-right:0.5rem"></i>Name</label>
+                        <input type="text" placeholder="Your full name">
+                    </div>
+                    <div class="form-group">
+                        <label><i class="fas fa-envelope" style="color:#ff6b6b;margin-right:0.5rem"></i>Email</label>
+                        <input type="email" placeholder="your@email.com">
+                    </div>
+                    <div class="form-group">
+                        <label><i class="fas fa-briefcase" style="color:#4ecdc4;margin-right:0.5rem"></i>Project</label>
+                        <select>
+                            <option>Business Website</option>
+                            <option>eCommerce Store</option>
+                            <option>Mobile App (PWA)</option>
+                            <option>Custom Interactive Tool</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label><i class="fas fa-dollar-sign" style="color:#ffd700;margin-right:0.5rem"></i>Budget</label>
+                        <input type="text" placeholder="$500 - $5,000">
+                    </div>
+                    <div class="form-group">
+                        <label><i class="fas fa-comment" style="color:#ccc;margin-right:0.5rem"></i>Details</label>
+                        <textarea rows="5" placeholder="Describe your dream website..."></textarea>
+                    </div>
+                    <button type="submit" class="btn-submit">
+                        <i class="fas fa-rocket" style="margin-right:1rem"></i>
+                        Launch My Project
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p style="margin-bottom:1rem;font-size:1.1rem">© 2024 WebCraft Studio. Building websites that generate revenue.</p>
+            <div class="social-links">
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-linkedin"></i></a>
+                <a href="#"><i class="fab fa-github"></i></a>
+                <a href="#"><i class="fas fa-envelope"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Navbar scroll effect
+        window.addEventListener('scroll', () => {
+            document.getElementById('header').classList.toggle('scrolled', window.scrollY > 50);
+        });
+
+        // Smooth scrolling
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({behavior: 'smooth'});
+            });
+        });
+
+        // Counter animation
+        const counters = document.querySelectorAll('.stat');
+        const animateCounters = () => {
+            counters.forEach(counter => {
+                const target = +counter.getAttribute('data-target');
+                const count = +counter.innerText;
+                const increment = target / 100;
+                if (count < target) {
+                    counter.innerText = Math.ceil(count + increment);
+                    setTimeout(animateCounters, 20);
+                } else {
+                    counter.innerText = target;
+                }
+            });
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    animateCounters();
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.5 });
+
+        document.querySelector('.features').addEventListener('mouseenter', () => {
+            observer.observe(document.querySelector('.stats'));
+        });
+
+        // Form submission
+        document.querySelector('.contact-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const btn = this.querySelector('.btn-submit');
+            btn.innerHTML = '<i class="fas fa-spinner fa-spin" style="margin-right:1rem"></i>Sending...';
+            setTimeout(() => {
+                alert('🚀 Quote sent! We\'ll reply within 24 hours.');
+                btn.innerHTML = '<i class="fas fa-rocket" style="margin-right:1rem"></i>Launch My Project';
+                this.reset();
+            }, 1500);
+        });
+
+        // Parallax effect
+        window.addEventListener('mousemove', (e) => {
+            const hero = document.querySelector('.hero');
+            const x = (e.clientX / window.innerWidth - 0.5) * 20;
+            const y = (e.clientY / window.innerHeight - 0.5) * 20;
+            hero.style.transform = `translate(${x}px, ${y}px)`;
+        });
+
+        // Scroll animations
+        const animateOnScroll = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0) rotateX(0deg)';
+                }
+            });
+        });
+
+        document.querySelectorAll('.feature-card, .price-card, .portfolio-item').forEach(el => {
+            el.style.opacity = '0';
+            el.style.transform = 'translateY(60px) rotateX(20deg)';
+            el.style.transition = 'all 0.8s cubic-bezier(0.68, -0.55, 0.265, 1.55)';
+            animateOnScroll.observe(el);
+        });
+    </script>
+</body>
+</html>
